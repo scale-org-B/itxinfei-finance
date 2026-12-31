@@ -1,0 +1,2 @@
+com.itxinfei.finance.api.security.InternalClientAutoConfiguration
+com.itxinfei.finance.api.seata.SeataAutoConfiguration

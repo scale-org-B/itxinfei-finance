@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://itxinfei-finance.pages.dev/sitemap-index.xml
